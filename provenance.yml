@@ -11,6 +11,12 @@ artifacts:
   capabilities/cvent-social-tables-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/cvent-social-tables-authentication-api.opencollection.json:
     method: derived
     evidence: openapi/cvent-social-tables-authentication-api
@@ -119,6 +125,9 @@ artifacts:
   collections/cvent-social-tables.postman_collection.json:
     method: derived
     evidence: openapi/cvent-social-tables
+  compliance/cvent-social-tables-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/cvent-social-tables-conformance.yml:
     method: derived
     evidence: declared in the artifact
@@ -143,10 +152,16 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
+  integrations/cvent-social-tables-integration-edges.yml:
+    method: searched
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -210,6 +225,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/cvent-social-tables-lifecycle.yml:
@@ -282,6 +300,9 @@ artifacts:
   overlays/cvent-social-tables-diagram-favorites-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-diagram-layouts-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/cvent-social-tables-diagram-layouts-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -291,6 +312,9 @@ artifacts:
   overlays/cvent-social-tables-diagrams-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-events-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/cvent-social-tables-events-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -300,6 +324,9 @@ artifacts:
   overlays/cvent-social-tables-guest-groups-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-lists-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-lists-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -315,9 +342,15 @@ artifacts:
   overlays/cvent-social-tables-layout-automation-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-properties-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/cvent-social-tables-properties-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-rooms-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/cvent-social-tables-rooms-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
