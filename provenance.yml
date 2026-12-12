@@ -167,13 +167,16 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/cvent-social-tables-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -224,21 +227,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -249,6 +237,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/cvent-social-tables-lifecycle.yml:
@@ -321,69 +312,120 @@ artifacts:
   overlays/cvent-social-tables-authentication-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-authentication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-diagram-favorites-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-diagram-favorites-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-diagram-layouts-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/cvent-social-tables-diagram-layouts-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-diagram-layouts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-diagram-template-presets-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-diagram-template-presets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-diagrams-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-diagrams-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-events-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/cvent-social-tables-events-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-checkin-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-checkin-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-groups-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-groups-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-lists-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/cvent-social-tables-guest-lists-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-meals-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-meals-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guest-tags-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guest-tags-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-guests-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-guests-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-layout-automation-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-layout-automation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-properties-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/cvent-social-tables-properties-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-properties-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-rooms-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
   overlays/cvent-social-tables-rooms-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-rooms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-snc-event-integration-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-snc-event-integration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/cvent-social-tables-users-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/cvent-social-tables-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/cvent-social-tables-packages.yml:
     method: searched
     evidence: declared in the artifact
